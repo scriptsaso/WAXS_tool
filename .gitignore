@@ -1,0 +1,30 @@
+# venv
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*/__pycache__/
+*.py[cod]
+
+# packaging / build artifacts
+*.egg-info/
+build/
+dist/
+pip-wheel-metadata/
+
+# streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# outputs / generated results
+outputs/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
